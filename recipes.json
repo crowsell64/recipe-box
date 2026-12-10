@@ -823,5 +823,43 @@
   ],
   "notes": "The search summary gave the method but not most amounts: the marinade, breading and sauce quantities here are standard copycat proportions, so adjust to taste.\nThe pickle juice marinade and the powdered sugar in the breading are what give the Chick-fil-A flavour.\nDon't crowd the pot or the oil temperature drops and the nuggets go greasy.",
   "source": "Copycat Chick-fil-A nuggets (web search summary and Facebook cooking posts)"
+ },
+ {
+  "id": "c-20261210-01",
+  "box": "mine",
+  "title": "Cheesy Air Fryer Hash Browns",
+  "category": "Sides",
+  "cuisine": "British",
+  "servings": 6,
+  "time": "1 hr",
+  "ingredients": [
+   "6 medium russet potatoes",
+   "40 g cornstarch (about 5 level tbsp)",
+   "100 g mozzarella, grated (about 1 cup)",
+   "1 tsp garlic powder",
+   "1 tsp black pepper",
+   "Salt, to taste",
+   "15 ml olive oil (1 tbsp), for brushing the whole batch",
+   "Sauce: 120 g Greek yogurt (about 1/2 cup)",
+   "Sauce: 30 g ketchup (about 2 tbsp)",
+   "Sauce: 1 tsp hot sauce",
+   "Sauce: 1 tsp garlic powder",
+   "Sauce: black pepper, to taste",
+   "Sauce: smoked paprika, to taste",
+   "Sauce: 1 tsp lemon juice",
+   "Sauce: salt, to taste"
+  ],
+  "steps": [
+   "Peel the potatoes and boil in salted water for about 8 minutes, until partly cooked but still firm in the centre.",
+   "Drain well and let cool until comfortable to handle. Grate coarsely, then spread out for a few minutes to let the steam escape. Gently squeeze out any excess moisture.",
+   "Mix the grated potato with the cornstarch, mozzarella, garlic powder, pepper and salt.",
+   "Divide into 6 and shape each into a flat oval or rectangle, about 2 cm (3/4 inch) thick. Refrigerate for 20 minutes to help them hold their shape.",
+   "Preheat the air fryer to 400°F (200°C). Brush both sides of the hash browns with the olive oil, keeping a little to grease the basket.",
+   "Arrange in a single layer with space between them, cooking in batches if needed.",
+   "Air fry, carefully turning halfway through, until golden and crisp outside and tender in the centre. Start checking at 6 minutes; timing depends on thickness and your air fryer.",
+   "Mix all the dipping sauce ingredients together and serve alongside the hash browns."
+  ],
+  "notes": "From The Fitness Chef (Facebook video): a lighter, higher-protein take on McDonald's hash browns.\nThe screenshots cut off parts of steps 3, 4 and 7, so the mixing and shaping wording is filled in from the video, and the total air-fry time isn't given: expect roughly 12 to 15 minutes.\nSqueezing out the moisture and chilling the patties are what keep them from falling apart.",
+  "source": "The Fitness Chef (Facebook video)"
  }
 ]

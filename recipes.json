@@ -969,5 +969,32 @@
   ],
   "notes": "Tips: use coarse Japanese panko, not ordinary breadcrumbs. Lightly mist the panko with water before breading for a lighter, more textured crust. Keep the oil around 175°C. Never cover after frying: trapped steam softens the coating.\nBoneless, skinless thighs work too and are even juicier.",
   "source": "Saved recipe"
+ },
+ {
+  "id": "c-20261220-01",
+  "box": "mine",
+  "title": "Smoked Salmon Dip",
+  "category": "Snacks",
+  "cuisine": "Canadian",
+  "servings": 8,
+  "time": "15 min + 1-2 hr chill",
+  "ingredients": [
+   "185 g smoked salmon, chopped",
+   "170 g full-fat cream cheese, softened",
+   "75 g sour cream",
+   "40 g mayonnaise",
+   "18 g green onion, finely chopped (about 2)",
+   "10 g lemon juice (2 tsp)",
+   "1 g black pepper (1/2 tsp)",
+   "1 g dried dill (1 tsp, or 1 tbsp fresh)"
+  ],
+  "steps": [
+   "Beat the softened cream cheese with the sour cream and mayonnaise until smooth.",
+   "Stir in the lemon juice, pepper and dill.",
+   "Fold in the chopped smoked salmon and green onion. Keep the salmon in bits for a chunky dip rather than blending it smooth.",
+   "Chill 1-2 hours so the flavours come together."
+  ],
+  "notes": "Copycat of Goodwater Seafoods Smoked Salmon Dip, worked out from the label's ingredient order. Makes 500 g.\nAdjust the lemon and dill to taste. Serve with crackers, bagel chips or veggies.",
+  "source": "Claude's copycat of Goodwater Seafoods"
  }
 ]

@@ -447,8 +447,8 @@ $('#importFile').addEventListener('change',async e=>{const f=e.target.files[0];e
 
 /* ---------- recipes sent by Claude (recipes.json beside the app) ---------- */
 async function pullFeed(){try{const r=await fetch('recipes.json',{cache:'no-store'});if(!r.ok)return;const list=await r.json();let seen=[];try{seen=JSON.parse(localStorage.getItem('recipebox.feed')||'[]')}catch(e){}
-  let n=0;for(const x of (Array.isArray(list)?list:list.recipes||[])){if(!x||!x.id||seen.includes(x.id))continue;seen.push(x.id);if(!recipes.some(y=>y.id===x.id)){{const c=cleanRecipe({...x,added:Date.now()});if(x.box!=='mine')c.box=x.box==='try'?'try':'idea';recipes.unshift(c);n++}}}
-  try{localStorage.setItem('recipebox.feed',JSON.stringify(seen))}catch(e){}if(n){if(!recipes.some(r=>!r.box))boxView='idea';saveLocal();renderAll();toast(`${n} new recipe${n===1?'':'s'} from Claude`)}}catch(e){}}
+  let n=0,rm=0;for(const x of (Array.isArray(list)?list:list.recipes||[])){if(!x||!x.id||seen.includes(x.id))continue;seen.push(x.id);if(Array.isArray(x.removeIds)){const b=recipes.length;recipes=recipes.filter(y=>!x.removeIds.includes(y.id));rm+=b-recipes.length;continue}if(!recipes.some(y=>y.id===x.id)){{const c=cleanRecipe({...x,added:Date.now()});if(x.box!=='mine')c.box=x.box==='try'?'try':'idea';recipes.unshift(c);n++}}}
+  try{localStorage.setItem('recipebox.feed',JSON.stringify(seen))}catch(e){}if(n||rm){if(!recipes.some(r=>!r.box))boxView='idea';saveLocal();renderAll();toast(n?`${n} new recipe${n===1?'':'s'} from Claude`:'Recipe Box updated by Claude')}}catch(e){}}
 $('#manual').addEventListener('click',()=>openEditor(null));
 
 /* ---------- nutrition (estimates per 100 g: kcal, protein, carbs, fat; grams per cup; grams each; grams per can) ---------- */

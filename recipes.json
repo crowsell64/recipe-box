@@ -891,43 +891,16 @@
   "source": "Family recipe sheet"
  },
  {
-  "id": "c-20261212-02",
-  "box": "mine",
-  "title": "Traditional Newfoundland Fish Cakes",
-  "category": "Mains",
-  "cuisine": "Newfoundland",
-  "servings": 12,
-  "time": "1 hr 30 min",
-  "ingredients": [
-   "600 g fresh cod fillets",
-   "600 g peeled potatoes",
-   "150 g onion, finely diced",
-   "30 g butter",
-   "20-30 g all-purpose flour (for binding)",
-   "2 tsp Newfoundland savoury",
-   "8 g salt (adjust to taste)",
-   "1/2 tsp black pepper",
-   "50 g all-purpose flour (for coating)",
-   "Vegetable oil or rendered salt pork fat, for frying"
-  ],
-  "steps": [
-   "Place the cod fillets in lightly salted water and gently simmer 5-8 minutes until cooked and easily flaked. Drain thoroughly, let the excess moisture evaporate, then break into flakes, removing any bones.",
-   "Boil the potatoes until tender. Drain and return to the warm pot for 1-2 minutes to dry. Mash without adding milk or butter.",
-   "Melt the 30 g butter in a frying pan and sauté the onion over medium-low heat 5-7 minutes until soft but not browned.",
-   "Combine the potatoes, cod, onion, savoury, salt and pepper. Taste and adjust the seasoning.",
-   "Add 20 g flour and mix gently. If too soft to hold its shape, add another 5-10 g. Don't overmix, so some larger flakes of cod remain.",
-   "Divide into 10-12 portions and shape into round patties 3/4 to 1 inch thick. Refrigerate 30-60 minutes.",
-   "Just before frying, lightly coat both sides and edges with the coating flour.",
-   "Heat about 1/8 inch of oil or rendered salt pork fat in a heavy frying pan over medium heat. Fry 4-5 minutes per side until golden brown and crispy, turning only once to prevent breaking. Make sure the centres are piping hot.",
-   "Drain on a wire rack."
-  ],
-  "notes": "Makes 10-12 fish cakes. No egg: flour does the binding.\nThe 50/50 fish-to-potato ratio gives a strong cod flavour. Use only enough flour to hold the mixture together.\nFry in rendered salt pork fat for the traditional Newfoundland flavour.\nServe with scrunchions, mustard pickles, homemade bread or baked beans.",
-  "source": "Saved note"
+  "id": "rm-20261219-01",
+  "removeIds": [
+   "c-20261212-02",
+   "c-20261219-01"
+  ]
  },
  {
-  "id": "c-20261219-01",
+  "id": "c-20261219-02",
   "box": "mine",
-  "title": "Traditional Newfoundland Fish Cakes (with Egg)",
+  "title": "Newfoundland Fish Cakes",
   "category": "Mains",
   "cuisine": "Newfoundland",
   "servings": 12,
@@ -935,29 +908,29 @@
   "ingredients": [
    "500 g cod fillets, thawed if frozen",
    "500 g potatoes, peeled",
-   "100 g onion, finely diced",
+   "125 g onion, finely diced",
    "30 g butter",
    "2 tsp dried Newfoundland summer savoury",
-   "6 g salt (1 tsp)",
+   "1 tsp salt",
    "1/2 tsp black pepper",
    "1 large egg, beaten",
+   "1-2 tbsp all-purpose flour, only if needed to bind",
    "40 g all-purpose flour, for coating",
-   "Oil, butter or salt pork fat, for frying",
-   "100 g salt pork, for scrunchions (optional)"
+   "100 g salt pork, for scrunchions and frying (or oil or butter)"
   ],
   "steps": [
    "Cut the potatoes into 2-inch chunks. Cover with cold salted water, bring to a boil, then simmer 15-20 minutes until tender. Drain well, return to the warm pot 1-2 minutes to dry, and mash without milk or butter.",
    "Bring a separate pot of lightly salted water to a gentle simmer. Poach the cod 5-8 minutes, depending on thickness, until it flakes easily. Drain, pat dry with paper towel and flake, removing any bones.",
    "Melt the 30 g butter in a frying pan over medium-low heat. Cook the onion 5-7 minutes until soft and translucent, without browning.",
    "Combine the potatoes, cod, onion and butter. Add the savoury, salt and pepper, then taste and adjust.",
-   "Let the mixture cool slightly, then add the beaten egg. Mix gently, keeping some larger flakes of cod intact.",
+   "Let the mixture cool slightly, then add the beaten egg. Mix gently, keeping some larger flakes of cod intact. Only if it's too soft to shape, add 1-2 tbsp flour.",
    "Divide into 10-12 portions and shape into round cakes about 3 inches across and 3/4 inch thick. Refrigerate 30-60 minutes.",
-   "Optional scrunchions: dice the salt pork into small cubes and fry slowly over medium-low heat until golden and crispy. Remove the scrunchions and keep the fat for frying.",
+   "Make the scrunchions: dice the salt pork into small cubes and fry slowly over medium-low heat until golden and crispy. Remove the scrunchions and keep the fat in the pan.",
    "Lightly coat the cakes on both sides and edges with flour, shaking off the excess.",
-   "Heat a shallow layer of oil, butter or salt pork fat over medium heat. Fry 4-5 minutes per side until golden brown, crispy and heated through, turning only once if possible.",
-   "Drain on paper towel. Serve with the scrunchions, homemade bread and molasses."
+   "Fry in the pork fat (add oil or butter if needed) over medium heat, 4-5 minutes per side until golden brown, crispy and heated through. Turn only once if possible.",
+   "Drain on paper towel. Serve with the scrunchions, homemade bread and molasses, or mustard pickles and baked beans."
   ],
-  "notes": "Made with fresh or frozen cod fillets, not salt cod. Makes 10-12 fish cakes. Fish-to-potato ratio 1:1 by weight.\nThe secret is keeping both the potatoes and cod as dry as possible. Don't add milk and don't overmix: you get a crispy outside with a soft, flaky, fish-filled centre.",
-  "source": "Saved recipe"
+  "notes": "Made with fresh or frozen cod fillets, not salt cod. Makes 10-12 fish cakes. Fish-to-potato ratio 1:1 by weight.\nThe egg is the binder: it holds the cakes together when turning and keeps the centres light. Flour goes in only if the mix is too soft.\nThe secret is keeping the potatoes and cod as dry as possible. No milk, and don't overmix: crispy outside, soft flaky centre.",
+  "source": "Combined from two saved recipes"
  }
 ]

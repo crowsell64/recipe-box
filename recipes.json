@@ -971,7 +971,13 @@
   "source": "Saved recipe"
  },
  {
-  "id": "c-20261220-01",
+  "id": "rm-20261220-01",
+  "removeIds": [
+   "c-20261220-01"
+  ]
+ },
+ {
+  "id": "c-20261220-02",
   "box": "mine",
   "title": "Smoked Salmon Dip",
   "category": "Snacks",
@@ -986,15 +992,16 @@
    "18 g green onion, finely chopped (about 2)",
    "10 g lemon juice (2 tsp)",
    "1 g black pepper (1/2 tsp)",
-   "1 g dried dill (1 tsp, or 1 tbsp fresh)"
+   "1 tbsp fresh chives, chopped",
+   "1 tsp capers, chopped"
   ],
   "steps": [
    "Beat the softened cream cheese with the sour cream and mayonnaise until smooth.",
-   "Stir in the lemon juice, pepper and dill.",
+   "Stir in the lemon juice, pepper, chives and capers.",
    "Fold in the chopped smoked salmon and green onion. Keep the salmon in bits for a chunky dip rather than blending it smooth.",
    "Chill 1-2 hours so the flavours come together."
   ],
-  "notes": "Copycat of Goodwater Seafoods Smoked Salmon Dip, worked out from the label's ingredient order. Makes 500 g.\nAdjust the lemon and dill to taste. Serve with crackers, bagel chips or veggies.",
+  "notes": "Copycat of Goodwater Seafoods Smoked Salmon Dip, worked out from the label's ingredient order, made without dill. Makes about 500 g.\nOther swaps: fresh parsley, 1/2-1 tsp prepared horseradish, or 1/2 tsp everything bagel seasoning. Adjust the lemon to taste. Serve with crackers, bagel chips or veggies.",
   "source": "Claude's copycat of Goodwater Seafoods"
  }
 ]

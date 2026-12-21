@@ -332,7 +332,7 @@ function showRecipe(){const r=cur,f=scaleF(),nu=nutOf(r);
   <p class="meta" style="margin:8px 0 0">${esc([cuisineOf(r),r.category,r.time].filter(Boolean).join(' · '))}</p>
   ${cookedTxt(r)?`<p class="cooked">${esc(cookedTxt(r))}</p>`:''}
   <div class="scalebar">${r.servings?`<div class="stepper"><button data-act="less" aria-label="Fewer servings">−</button><span>Serves ${fmtQty(serv)}</span><button data-act="more" aria-label="More servings">+</button></div>`:''}
-   <div class="mults" role="group" aria-label="Scale recipe">${[[.5,'½×'],[1,'1×'],[2,'2×'],[3,'3×']].map(([k,l])=>`<button data-mult="${k}" aria-pressed="${Math.abs(f-k)<.001}">${l}</button>`).join('')}</div>
+   <div class="mults" role="group" aria-label="Scale recipe">${[[.5,'½×'],[1,'1×'],[1.5,'1½×'],[2,'2×'],[3,'3×']].map(([k,l])=>`<button data-mult="${k}" aria-pressed="${Math.abs(f-k)<.001}">${l}</button>`).join('')}</div>
    <button class="unitbtn" data-act="units" aria-pressed="${metric}">${metric?'Metric':'Cups & spoons'}</button></div>
   ${nu.hit?`<div class="nut"><b>≈ ${Math.round(nu.kcal)} kcal</b><span>${nu.per?'per serving':'whole recipe'}</span><span>Protein ${Math.round(nu.p)} g</span><span>Carbs ${Math.round(nu.c)} g</span><span>Fat ${Math.round(nu.f)} g</span><small>Estimate from ${nu.hit} of ${nu.tot} ingredients${nu.hit<nu.tot?' (the rest weren’t recognised)':''}.</small></div>`:''}
   ${(()=>{const rc=recipeCost(r,serv);if(!r.servings){rc.total*=mult}return rc.tot?`<p class="cost">${rc.hit?`<b>≈ ${money(rc.total)}</b>${rc.per!=null?` · ${money(rc.per)} a serving`:''} <span class="meta">(${rc.hit} of ${rc.tot} ingredients priced)</span>`:`<span class="meta">Add prices in your shopping list to see what this costs.</span>`}</p>`:''})()}

@@ -1011,7 +1011,13 @@
   ]
  },
  {
-  "id": "c-20261221-02",
+  "id": "rm-20261221-02",
+  "removeIds": [
+   "c-20261221-02"
+  ]
+ },
+ {
+  "id": "c-20261221-03",
   "box": "mine",
   "title": "Craig's Newfoundland Poolish Pizza Dough",
   "category": "Mains",
@@ -1028,13 +1034,13 @@
    "3 g instant dry yeast (final dough)"
   ],
   "steps": [
-   "Night 1, poolish: mix 300 g flour, 300 g water and 0.5 g yeast. Leave 1 hour at room temperature, then refrigerate 16-24 hours.",
+   "Night 1, poolish: mix 300 g flour, 300 g water and 0.5 g yeast. Leave 2 hours at room temperature, then refrigerate 16-24 hours.",
    "Final dough: dissolve the salt in the 350 g cold water. Mix in all the poolish and the 3 g yeast, then add the 700 g flour and mix.",
    "Rest 15 minutes, then divide into 6 balls (about 280 g each).",
    "Pizza today: leave the balls covered at room temperature about 2-3 hours. Go by the dough, not the clock: they're ready when relaxed, somewhat expanded and airy.",
    "Pizza tomorrow: give the balls only 20-30 minutes at room temperature, then refrigerate at 3-4°C for about 24 hours. Take them out 2 1/2 to 3 hours before baking."
   ],
-  "notes": "Makes 6 balls of about 280 g. Total flour 1000 g, water 650 g (65% hydration), salt 2.8%. The poolish stays at 100% hydration (300 g flour + 300 g water); only the final-dough water was reduced.\n9 balls (1.5x): poolish 450 g flour + 450 g water + 0.75 g IDY; final dough 1050 g flour + 525 g water + 42 g salt + 4.5 g yeast.\nIDY = instant dry yeast.",
+  "notes": "Makes 6 balls of about 280 g. Total flour 1000 g, water 650 g (65% hydration), salt 2.8%. The poolish stays at 100% hydration (300 g flour + 300 g water); only the final-dough water was reduced.\n9 balls (1.5x): poolish 450 g flour + 450 g water + 0.75 g IDY; final dough 1050 g flour + 525 g water + 42 g salt + 4.5 g yeast.\nIDY = instant dry yeast.\nPoolish is ready when the surface is covered in bubbles, it's domed or just starting to dip, and it smells a bit boozy and sweet. If it's still flat after the fridge, leave it on the counter 1-2 hours before mixing the final dough.",
   "source": "Craig's own recipe"
  }
 ]

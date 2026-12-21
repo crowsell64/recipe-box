@@ -1023,7 +1023,13 @@
   ]
  },
  {
-  "id": "c-20261221-04",
+  "id": "rm-20261221-04",
+  "removeIds": [
+   "c-20261221-04"
+  ]
+ },
+ {
+  "id": "c-20261221-05",
   "box": "mine",
   "title": "Craig's Newfoundland Poolish Pizza Dough",
   "category": "Mains",
@@ -1040,14 +1046,14 @@
    "3 g instant dry yeast (final dough)"
   ],
   "steps": [
-   "Night 1, poolish: mix 300 g flour, 300 g water and 0.5 g yeast. Leave 2 hours at room temperature, then refrigerate 16-24 hours.",
-   "Final dough: dissolve the salt in the 350 g cold water. Mix in all the poolish and the 3 g yeast, then add the 700 g flour and mix.",
-   "Rest 15 minutes, then divide into 6 balls (about 280 g each). Keep the balls covered at every stage (lidded container, dough tray, or lightly oiled and wrapped) so they don't dry out and form a skin.",
+   "Night 1, poolish: mix the poolish flour, poolish water and poolish yeast. Leave 2 hours at room temperature, then refrigerate 16-24 hours.",
+   "Final dough: dissolve the salt in the cold final-dough water. Mix in all the poolish and the final-dough yeast, then add the final-dough flour and mix.",
+   "Rest 15 minutes, then divide into balls of about 280 g (6 balls at 1×, 9 balls at 1½×). Keep the balls covered at every stage (lidded container, dough tray, or lightly oiled and wrapped) so they don't dry out and form a skin.",
    "Pizza today: leave the balls covered at room temperature about 2-3 hours. Go by the dough, not the clock: they're ready when relaxed, somewhat expanded and airy.",
    "Pizza tomorrow: give the balls only 20-30 minutes at room temperature, then refrigerate at 3-4°C for about 24 hours. Take them out 2 1/2 to 3 hours before baking.",
    "Pizza tonight (e.g. ball at 7 am, bake at 6 pm): mix the final dough about 6:30 am, ball at 7:00, leave covered 20-30 minutes, then refrigerate around 7:30. Take them out about 3:00-3:30 pm (closer to 3:00 if the kitchen is under 20°C) and leave covered on the counter until baking at 6:00 pm."
   ],
-  "notes": "Makes 6 balls of about 280 g. Total flour 1000 g, water 650 g (65% hydration), salt 2.8%. The poolish stays at 100% hydration (300 g flour + 300 g water); only the final-dough water was reduced.\n9 balls (1.5x): poolish 450 g flour + 450 g water + 0.75 g IDY; final dough 1050 g flour + 525 g water + 42 g salt + 4.5 g yeast.\nIDY = instant dry yeast.\nPoolish is ready when the surface is covered in bubbles, it's domed or just starting to dip, and it smells a bit boozy and sweet. If it's still flat after the fridge, leave it on the counter 1-2 hours before mixing the final dough.",
+  "notes": "Ball weight is about 280 g at any batch size: use 1½× for 9 balls.\n65% hydration (total water ÷ total flour), salt 2.8% of flour. The poolish is 100% hydration (equal flour and water by weight).\nPoolish is ready when the surface is covered in bubbles, it's domed or just starting to dip, and it smells a bit boozy and sweet. If it's still flat after the fridge, leave it on the counter 1-2 hours before mixing the final dough.\nIDY = instant dry yeast.",
   "source": "Craig's own recipe"
  }
 ]

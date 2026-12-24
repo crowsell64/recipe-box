@@ -359,37 +359,6 @@
   "source": "Suggested by Claude"
  },
  {
-  "id": "c-20261121-14",
-  "title": "Seafood Chowder",
-  "category": "Soups",
-  "cuisine": "Canadian",
-  "servings": 6,
-  "time": "45 min",
-  "ingredients": [
-   "4 slices bacon, chopped",
-   "1 onion, diced",
-   "2 stalks celery, diced",
-   "3 tbsp flour",
-   "3 cups fish stock",
-   "4 medium potatoes, diced",
-   "1 lb haddock, cut in chunks",
-   "1/2 lb scallops",
-   "1/2 lb shrimp",
-   "1 cup evaporated milk",
-   "1 cup milk",
-   "2 tbsp butter",
-   "1/2 tsp black pepper"
-  ],
-  "steps": [
-   "Cook the bacon until crisp. Add the onion and celery and soften 5 minutes.",
-   "Stir in the flour, then the stock and potatoes. Simmer 15 minutes until the potatoes are tender.",
-   "Add the haddock, scallops and shrimp and simmer gently 5 minutes.",
-   "Stir in both milks, the butter and pepper and heat through without boiling."
-  ],
-  "notes": "Use whatever seafood is on sale; cod or mussels work well.",
-  "source": "Suggested by Claude"
- },
- {
   "id": "c-20261121-15",
   "title": "Moose Stew",
   "category": "Mains",
@@ -1087,5 +1056,47 @@
   ],
   "notes": "Servings = 12-inch pizzas: makes enough for two. Use the scale buttons for more pizzas.\nGoes with Craig's Newfoundland Poolish Pizza Dough.",
   "source": "Saved recipe"
+ },
+ {
+  "id": "rm-20261224-01",
+  "removeIds": [
+   "c-20261121-14"
+  ]
+ },
+ {
+  "id": "c-20261224-01",
+  "box": "mine",
+  "title": "Seafood Chowder",
+  "category": "Soups",
+  "cuisine": "Newfoundland",
+  "servings": 6,
+  "time": "1 hr",
+  "ingredients": [
+   "1 lb haddock (or cod), in large pieces",
+   "4 cups water, for poaching the fish",
+   "4 slices bacon, chopped",
+   "1 onion, diced",
+   "2 stalks celery, diced",
+   "3 tbsp flour",
+   "3 cups fish broth (strained poaching water)",
+   "4 medium potatoes, diced",
+   "1/2 lb scallops",
+   "1/2 lb shrimp",
+   "150 ml 35% whipping cream",
+   "350 ml 2% milk",
+   "2 tbsp butter",
+   "1/2 tsp black pepper"
+  ],
+  "steps": [
+   "Poach the haddock gently in the water until just cooked, 5-8 minutes. Lift out the fish and set it aside.",
+   "Strain the cooking water to remove any bones, skin or foam. If it tastes weak, simmer it uncovered to concentrate the flavour. This is your fish broth.",
+   "In a large pot, cook the bacon until crisp. Add the onion and celery and soften 5 minutes.",
+   "Stir in the flour, then the fish broth and potatoes. Simmer about 15 minutes until the potatoes are tender.",
+   "Add the raw scallops and shrimp and simmer until just cooked, 3-4 minutes.",
+   "Add the cooked fish in chunks, the cream, milk, butter and pepper. Heat gently without boiling so the fish doesn't break apart or overcook.",
+   "Taste before adding any salt: the bacon and broth already add some."
+  ],
+  "notes": "Using the fish's own cooking water gives a natural fish broth instead of store-bought stock.\nFor a richer, restaurant-style chowder, use equal amounts of cream and milk (e.g. 250 ml each) instead of the 150/350 split. Add the cream and milk near the end and never let it boil.\nOther seafood works too: cod, mussels, or whatever is on sale.",
+  "source": "Craig's version"
  }
 ]
